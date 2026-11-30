@@ -28,7 +28,7 @@
         "@fortawesome/free-solid-svg-icons": "^7.3.1",
         "@fortawesome/react-fontawesome": "^3.5.0",
         "@supabase/supabase-js": "^2.119.2",
-        "mapbox-gl": "^3.35.2",
+        "mapbox-gl": "^3.36.0",
         "react": "^19.3.1",
         "react-dom": "^19.3.1",
         "react-metrika": "^1.2.0",
